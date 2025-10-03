@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<!-- saved from url=(0064)http://localhost/aulia_xirpl2/SimpleAbsen/dashboard_karyawan.php -->
+<html lang="id"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+
+<title>Absensi Karyawan - JACCS MPM</title>
+<link href="./index_files/bootstrap.min.css" rel="stylesheet">
+<link rel="stylesheet" href="./index_files/bootstrap-icons.css">
+<style>
+body {
+    background: #f8f9fa;
+    font-family: 'Segoe UI', sans-serif;
+}
+.navbar {
+    background: #08315cff;
+    padding: 0.5rem 1rem;
+}
+.navbar-brand {
+    color: #fff !important;
+    font-weight: bold;
+    font-size: 1.3rem;
+    display: flex;
+    align-items: center;
+}
+.navbar-brand img {
+    height: 50px;
+    margin-right: 10px;
+}
+.navbar-title {
+    flex: 1;
+    text-align: center;
+    color: #fff;
+    font-size: 1.4rem;
+    font-weight: 600;
+    display: flex;
+    align-items: center;
+}
+.nav-link {
+    color: #fff !important;
+    font-weight: 500;
+}
+.nav-link:hover {
+    text-decoration: underline;
+}
+.card-karyawan {
+    border-radius: 12px;
+    transition: transform 0.3s, box-shadow 0.3s;
+    cursor: pointer;
+}
+.card-karyawan:hover {
+    transform: translateY(-8px) scale(1.02);
+    box-shadow: 0 8px 18px rgba(0,0,0,0.25);
+}
+.card-karyawan .card-body {
+    text-align: center;
+}
+.card-karyawan h5 {
+    margin-bottom: 5px;
+    font-weight: 600;
+    color: #08315cff;
+}
+.card-karyawan p {
+    margin-bottom: 8px;
+    color: #555;
+    font-size: 0.9rem;
+}
+.search-bar {
+    max-width: 400px;
+}
+</style>
+</head>
+<body>
+
+<!-- Header -->
+<nav class="navbar navbar-expand-lg">
+    <div class="container-fluid align-items-center">
+        <a class="navbar-brand d-flex align-items-center" href="http://localhost/aulia_xirpl2/SimpleAbsen/dashboard_karyawan.php#">
+            <img src="./index_files/mpmlogoo.png" alt="Logo">
+        </a>
+
+        <div class="navbar-title d-flex align-items-center">
+            ABSENSI KARYAWAN
+        </div>
+
+        <div class="d-flex align-items-center">
+            <!-- Search Bar -->
+            <form method="get" class="d-flex me-3 search-bar">
+                <input type="text" name="search" class="form-control form-control-sm" placeholder="Cari nama atau NRK" value="">
+                <button class="btn btn-outline-light ms-2" type="submit">
+                    <i class="bi bi-search"></i>
+                </button>
+            </form>
+
+            <a href="http://localhost/aulia_xirpl2/SimpleAbsen/rekapan.php" class="nav-link d-flex align-items-center">
+                <i class="bi bi-clipboard-data me-1"></i> Rekapan Absensi
+            </a>
+        </div>
+    </div>
+</nav>
+
+<!-- Konten -->
+<div class="container mt-4">
+    <h2 class="text-center mb-4 fw-bold" style="color:#08315cff;">Daftar Karyawan</h2>
+
+    
+    <div class="row g-4">
+                                    <div class="col-md-4 col-sm-6">
+                    <a href="http://localhost/aulia_xirpl2/SimpleAbsen/absen.php?id=10" style="text-decoration:none; color:inherit;">
+                        <div class="card card-karyawan h-100">
+                            <div class="card-body">
+                                <h5>Abram Nata</h5>
+                                <p>Branch Manager</p>
+                                <span class="badge bg-dark">NRK: 972</span>
+                            </div>
+                        </div>
+                    </a>
+                </div>
+                            <div class="col-md-4 col-sm-6">
+                    <a href="http://localhost/aulia_xirpl2/SimpleAbsen/absen.php?id=1" style="text-decoration:none; color:inherit;">
+                        <div class="card card-karyawan h-100">
+                            <div class="card-body">
+                                <h5>Aulia Rakmawati</h5>
+                                <p>Magang</p>
+                                <span class="badge bg-dark">NRK: 777</span>
+                            </div>
+                        </div>
+                    </a>
+                </div>
+                            <div class="col-md-4 col-sm-6">
+                    <a href="http://localhost/aulia_xirpl2/SimpleAbsen/absen.php?id=6" style="text-decoration:none; color:inherit;">
+                        <div class="card card-karyawan h-100">
+                            <div class="card-body">
+                                <h5>Bayu Setiawan</h5>
+                                <p>Magang</p>
+                                <span class="badge bg-dark">NRK: 721</span>
+                            </div>
+                        </div>
+                    </a>
+                </div>
+                            <div class="col-md-4 col-sm-6">
+                    <a href="http://localhost/aulia_xirpl2/SimpleAbsen/absen.php?id=2" style="text-decoration:none; color:inherit;">
+                        <div class="card card-karyawan h-100">
+                            <div class="card-body">
+                                <h5>Diah Ratna</h5>
+                                <p>Custodian</p>
+                                <span class="badge bg-dark">NRK: 123</span>
+                            </div>
+                        </div>
+                    </a>
+                </div>
+                            <div class="col-md-4 col-sm-6">
+                    <a href="http://localhost/aulia_xirpl2/SimpleAbsen/absen.php?id=5" style="text-decoration:none; color:inherit;">
+                        <div class="card card-karyawan h-100">
+                            <div class="card-body">
+                                <h5>Gilang Yuga</h5>
+                                <p>Magang</p>
+                                <span class="badge bg-dark">NRK: 864</span>
+                            </div>
+                        </div>
+                    </a>
+                </div>
+                            <div class="col-md-4 col-sm-6">
+                    <a href="http://localhost/aulia_xirpl2/SimpleAbsen/absen.php?id=7" style="text-decoration:none; color:inherit;">
+                        <div class="card card-karyawan h-100">
+                            <div class="card-body">
+                                <h5>Ike Pusvitasari</h5>
+                                <p>Collection Admin</p>
+                                <span class="badge bg-dark">NRK: 283</span>
+                            </div>
+                        </div>
+                    </a>
+                </div>
+                            <div class="col-md-4 col-sm-6">
+                    <a href="http://localhost/aulia_xirpl2/SimpleAbsen/absen.php?id=12" style="text-decoration:none; color:inherit;">
+                        <div class="card card-karyawan h-100">
+                            <div class="card-body">
+                                <h5>Irsyadul Ibad</h5>
+                                <p>Admin Creadit</p>
+                                <span class="badge bg-dark">NRK: 137</span>
+                            </div>
+                        </div>
+                    </a>
+                </div>
+                            <div class="col-md-4 col-sm-6">
+                    <a href="http://localhost/aulia_xirpl2/SimpleAbsen/absen.php?id=4" style="text-decoration:none; color:inherit;">
+                        <div class="card card-karyawan h-100">
+                            <div class="card-body">
+                                <h5>Laurena Dwi</h5>
+                                <p>Magang</p>
+                                <span class="badge bg-dark">NRK: 888</span>
+                            </div>
+                        </div>
+                    </a>
+                </div>
+                            <div class="col-md-4 col-sm-6">
+                    <a href="http://localhost/aulia_xirpl2/SimpleAbsen/absen.php?id=11" style="text-decoration:none; color:inherit;">
+                        <div class="card card-karyawan h-100">
+                            <div class="card-body">
+                                <h5>M Ilham</h5>
+                                <p>Admin Creadit</p>
+                                <span class="badge bg-dark">NRK: 148</span>
+                            </div>
+                        </div>
+                    </a>
+                </div>
+                            <div class="col-md-4 col-sm-6">
+                    <a href="http://localhost/aulia_xirpl2/SimpleAbsen/absen.php?id=3" style="text-decoration:none; color:inherit;">
+                        <div class="card card-karyawan h-100">
+                            <div class="card-body">
+                                <h5>Miftakhul Jannah</h5>
+                                <p>Custodian</p>
+                                <span class="badge bg-dark">NRK: 098</span>
+                            </div>
+                        </div>
+                    </a>
+                </div>
+                            <div class="col-md-4 col-sm-6">
+                    <a href="http://localhost/aulia_xirpl2/SimpleAbsen/absen.php?id=8" style="text-decoration:none; color:inherit;">
+                        <div class="card card-karyawan h-100">
+                            <div class="card-body">
+                                <h5>Shinta Dewi </h5>
+                                <p>Cashier</p>
+                                <span class="badge bg-dark">NRK: 872</span>
+                            </div>
+                        </div>
+                    </a>
+                </div>
+                            <div class="col-md-4 col-sm-6">
+                    <a href="http://localhost/aulia_xirpl2/SimpleAbsen/absen.php?id=9" style="text-decoration:none; color:inherit;">
+                        <div class="card card-karyawan h-100">
+                            <div class="card-body">
+                                <h5>Sri Wulandari</h5>
+                                <p>Branch Operational Supervisor</p>
+                                <span class="badge bg-dark">NRK: 102</span>
+                            </div>
+                        </div>
+                    </a>
+                </div>
+                        </div>
+</div>
+
+<!-- Footer -->
+<footer class="text-white mt-4 w-100" style="background-color:#08315cff;">
+    <div class="container py-4">
+        <div class="row gy-4">
+            <div class="col-md-4">
+                <h5 class="fw-bold border-bottom pb-2 mb-3">
+                    <i class="bi bi-building me-2"></i>JACCS MPM
+                </h5>
+                <p>Perusahaan pembiayaan yang menyediakan layanan keuangan modern, cepat, dan terpercaya.</p>
+            </div>
+            <div class="col-md-4">
+                <h5 class="fw-bold border-bottom pb-2 mb-3">
+                    <i class="bi bi-telephone me-2"></i>Kontak
+                </h5>
+                <p><i class="bi bi-geo-alt me-2"></i>Jl. Mojopahit No.349b, Mojokerto, Jawa Timur</p>
+                <p><i class="bi bi-envelope me-2"></i>pelanggan@jaccs-mpmfinance.com</p>
+                <p><i class="bi bi-phone me-2"></i>: (0321) 330559 </p>
+            </div>
+            <div class="col-md-4">
+                <h5 class="fw-bold border-bottom pb-2 mb-3">
+                    <i class="bi bi-clock-history me-2"></i>Web Absensi
+                </h5>
+                <p>Aplikasi absensi online untuk mencatat kehadiran karyawan secara cepat dan efisien.</p>
+            </div>
+        </div>
+    </div>
+    <div class="text-center p-3" style="background-color: rgba(0,0,0,0.3);">
+        © 2025 JACCS MPM - All Rights Reserved.
+    </div>
+</footer>
+
+
+
+</body></html>
